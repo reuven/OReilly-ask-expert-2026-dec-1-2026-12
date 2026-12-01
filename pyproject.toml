@@ -15,4 +15,5 @@ dependencies = [
     "pyarrow",
     "xlrd",
     "marimo>=0.26.0",
+    "statsmodels>=0.15.0",
 ]
